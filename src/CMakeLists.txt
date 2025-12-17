@@ -1,0 +1,12 @@
+add_subdirectory(awp)
+add_subdirectory(topography)
+add_subdirectory(argparse)
+add_subdirectory(mpi)
+add_subdirectory(interpolation)
+add_subdirectory(buffers)
+add_subdirectory(readers)
+add_subdirectory(vtk)
+add_subdirectory(test)
+add_subdirectory(checksum)
+add_subdirectory(grid)
+
