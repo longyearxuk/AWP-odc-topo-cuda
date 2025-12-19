@@ -5,24 +5,27 @@
   - interactive mode need for mvapich version
   - module options are included in this compile script
 
+```
 idev -p gh -t 1:00:00 -N 1
 ./compile_mvp.sh
-
+```
 
 ### TACC Vista compilation: using openmpi
 
+```
 module reset
 module load cuda
 ./compile.sh
+```
 
 ### But there are a few things you need to know in order to get the optimal performance for running AWP on Vista.
 
-  1/ Add the -bynode flag when running the code using mpirun.
-  2/ Add export OMPI_MCA_io=^ompio before running the job. This will significantly improve the performance if your case has a large IO.
+  - 1/ Add the -bynode flag when running the code using mpirun.
+  - 2/ Add export OMPI_MCA_io=^ompio before running the job. This will significantly improve the performance if your case has a large IO.
  
+  -  And here is an example job script,
 
-### And here is an example job script,
-
+```
 awpexec=/scratch/08458/wz_tacc/AWP/awp-topo-cmake-gh/release/src/awp/pmcl3d
 cd $SLURM_SUBMIT_DIR
 echo STARTING `date`
@@ -58,7 +61,7 @@ mpirun -np 1440 -bynode  $awpexec \
   --QSI 0.05 --QPQSR 2.0 --VMIN 250.0 --MAXVPVSR 10. --DMIN 1500. \
   --FOLLOWBATHY 1 --SoCalQ 0
 echo ENDING `date`
-
+```
 
 
 ## Dependencies for Summit (old version)
