@@ -18,9 +18,9 @@ module load cuda
 ./compile.sh
 ```
 
-### But there are a few things you need to know in order to get the optimal performance for running AWP on Vista.
+### Maximize performance when running AWP on Vista.
 
-  - 1/ Add the -bynode flag when running the code using mpirun.
+  - 1/ Add the -bynode flag when running the code using mpirun & openmpi.
   - 2/ Add export OMPI_MCA_io=^ompio before running the job. This will significantly improve the performance if your case has a large IO.
  
   -  And here is an example job script,
