@@ -1,5 +1,5 @@
 # Installation on TACC Vista
-# Updated 12/17/2025 based on Wenyang Zhang's suggestion
+  - Updated 12/18/2025 by Ke Xu based on suggestions from Wenyang Zhang (TACC) and Te-Yang Yeh (USC)
 
 ### TACC Vista compilation: using mvapich 
   - interactive mode need for mvapich version
